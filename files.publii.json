@@ -5,6 +5,16 @@
         "md5": "3b78b6aa3610a5ea060a189f026ab8d1"
     },
     {
+        "path": "a-stylish-and-comfortable-addition-to-modern-living-spaces",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/a-stylish-and-comfortable-addition-to-modern-living-spaces/index.html",
+        "type": "file",
+        "md5": "ad0642efc21557fd368af2467f4a08f0"
+    },
+    {
         "path": "about-us",
         "type": "directory",
         "md5": false
@@ -15,6 +25,16 @@
         "md5": "76827cfb184a0be3ee43e5f03bc85936"
     },
     {
+        "path": "add-color-texture-and-personality-to-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/add-color-texture-and-personality-to-your-home/index.html",
+        "type": "file",
+        "md5": "cd2977d9050c4a68df63190347bcc91a"
+    },
+    {
         "path": "adding-comfort-and-versatility-to-modern-living-spaces",
         "type": "directory",
         "md5": false
@@ -22,7 +42,7 @@
     {
         "path": "/adding-comfort-and-versatility-to-modern-living-spaces/index.html",
         "type": "file",
-        "md5": "037ed81ee645eaf2a4d014b34eb68599"
+        "md5": "500032bac5aaa464c95a664aae71311d"
     },
     {
         "path": "adding-personality-and-elegance-to-your-home-with-decorative-textiles",
@@ -32,7 +52,7 @@
     {
         "path": "/adding-personality-and-elegance-to-your-home-with-decorative-textiles/index.html",
         "type": "file",
-        "md5": "a1b332adfe6abe6cb2ea90b92cc85e81"
+        "md5": "41da3befaf109bbf5b89b30a7cd3007c"
     },
     {
         "path": "assets",
@@ -112,7 +132,7 @@
     {
         "path": "/authors/marie-e-tyler/index.html",
         "type": "file",
-        "md5": "3f49eacafa2abf958fa311e4aa839c10"
+        "md5": "a2c9ad311723089f23b5f9205ba212e0"
     },
     {
         "path": "authors/marie-e-tyler/page",
@@ -127,7 +147,7 @@
     {
         "path": "/authors/marie-e-tyler/page/2/index.html",
         "type": "file",
-        "md5": "119424e3b5e295ef0953b08783a2243f"
+        "md5": "d6a6d29e9750242a85bc33871362e371"
     },
     {
         "path": "authors/marie-e-tyler/page/3",
@@ -137,7 +157,7 @@
     {
         "path": "/authors/marie-e-tyler/page/3/index.html",
         "type": "file",
-        "md5": "26ee9b58328f5c632cd4cc67cda6dd72"
+        "md5": "219e2cf430c4ae14c6440bc11da3a946"
     },
     {
         "path": "authors/marie-e-tyler/page/4",
@@ -147,7 +167,7 @@
     {
         "path": "/authors/marie-e-tyler/page/4/index.html",
         "type": "file",
-        "md5": "4f09a34a60c07da1414a0d0320f04248"
+        "md5": "aba78a444475c8dd998cd4ea80e07d82"
     },
     {
         "path": "authors/marie-e-tyler/page/5",
@@ -157,7 +177,7 @@
     {
         "path": "/authors/marie-e-tyler/page/5/index.html",
         "type": "file",
-        "md5": "edc268c5db4fcd3cd9619cd8f6653c5e"
+        "md5": "a535442228589c8cc1d77a900efb3921"
     },
     {
         "path": "bringing-timeless-charm-and-modern-comfort-into-your-home",
@@ -177,7 +197,7 @@
     {
         "path": "/bringing-warmth-and-texture-into-your-home-with-cozy-decorative-textiles/index.html",
         "type": "file",
-        "md5": "92a4ab5fb9b0e9f843ab18692f294b99"
+        "md5": "c97b8fda0a16249a67c334e386a02d62"
     },
     {
         "path": "comfortable-floor-seating-ideas-for-a-stylish-and-welcoming-home",
@@ -187,7 +207,7 @@
     {
         "path": "/comfortable-floor-seating-ideas-for-a-stylish-and-welcoming-home/index.html",
         "type": "file",
-        "md5": "4486f3dd79aa4d0ceb5d9d41b0c3a140"
+        "md5": "b5c74978b191086466a4e03282b91f45"
     },
     {
         "path": "contact-us",
@@ -217,7 +237,7 @@
     {
         "path": "/creating-a-cozy-and-inviting-home-with-beautiful-textures/index.html",
         "type": "file",
-        "md5": "a7b2e7776eaf38db3d0b20642199b7ac"
+        "md5": "8b462748aa946d6ebc7d837ae85fcc56"
     },
     {
         "path": "creating-a-light-and-airy-home-with-natural-window-treatments",
@@ -247,7 +267,7 @@
     {
         "path": "/creative-seating-ideas-to-make-your-home-more-comfortable-and-inviting/index.html",
         "type": "file",
-        "md5": "771d5d55bd569254ef92fe7f46104c94"
+        "md5": "211953582f4a4a9a3fd1c4d8dee96059"
     },
     {
         "path": "creative-ways-to-make-your-home-more-comfortable-with-decorative-floor-seating",
@@ -257,7 +277,7 @@
     {
         "path": "/creative-ways-to-make-your-home-more-comfortable-with-decorative-floor-seating/index.html",
         "type": "file",
-        "md5": "e4c2d32dcc279febe789ac7c812d9da4"
+        "md5": "8beaffc611ea1757fafc2f9e83550615"
     },
     {
         "path": "creative-window-treatment-ideas-for-a-stylish-and-functional-home",
@@ -292,12 +312,12 @@
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "99d24753fd2fe4ebecc7804028f05581"
+        "md5": "2d3c1d65833c60a34fdc08faba8a22e7"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "180aef373a492bef19f84da3dcbd2d0e"
+        "md5": "7a6b0b7490d10fe42a3f4ff325a43beb"
     },
     {
         "path": "how-decorative-cushions-can-transform-the-look-of-your-living-space",
@@ -307,7 +327,7 @@
     {
         "path": "/how-decorative-cushions-can-transform-the-look-of-your-living-space/index.html",
         "type": "file",
-        "md5": "585ac68ea79b8c1314e9bd33a18e2796"
+        "md5": "3d3ef3f9da28b16f5b718238df507eae"
     },
     {
         "path": "how-to-add-warmth-and-personality-to-your-home-with-patterned-floor-coverings",
@@ -332,7 +352,7 @@
     {
         "path": "index.html",
         "type": "file",
-        "md5": "e51fa4b3cc7c4143905174c1547e3181"
+        "md5": "66be6167b420e020169d9cb10f58f681"
     },
     {
         "path": "media",
@@ -1510,6 +1530,246 @@
         "md5": "e7fd2628b418e0de2a63fab18f6424a6"
     },
     {
+        "path": "media/posts/25",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/25/images-2026-12-10T100656.603.jpg",
+        "type": "file",
+        "md5": "f3866bc5f93b47b855baa5defcb8da64"
+    },
+    {
+        "path": "/media/posts/25/images-2026-12-10T100705.373.jpg",
+        "type": "file",
+        "md5": "c4a98ed5665b5233bdf22c03293522ef"
+    },
+    {
+        "path": "media/posts/25/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100656.603-2xl.jpg",
+        "type": "file",
+        "md5": "f1641a4dd7fc0382999336e231b75f01"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100656.603-lg.jpg",
+        "type": "file",
+        "md5": "f1641a4dd7fc0382999336e231b75f01"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100656.603-md.jpg",
+        "type": "file",
+        "md5": "f1641a4dd7fc0382999336e231b75f01"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100656.603-sm.jpg",
+        "type": "file",
+        "md5": "f1641a4dd7fc0382999336e231b75f01"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100656.603-xl.jpg",
+        "type": "file",
+        "md5": "f1641a4dd7fc0382999336e231b75f01"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100656.603-xs.jpg",
+        "type": "file",
+        "md5": "f1641a4dd7fc0382999336e231b75f01"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100705.373-2xl.jpg",
+        "type": "file",
+        "md5": "b4f47086db27353365867262f56abcad"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100705.373-lg.jpg",
+        "type": "file",
+        "md5": "b4f47086db27353365867262f56abcad"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100705.373-md.jpg",
+        "type": "file",
+        "md5": "b4f47086db27353365867262f56abcad"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100705.373-sm.jpg",
+        "type": "file",
+        "md5": "b4f47086db27353365867262f56abcad"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100705.373-xl.jpg",
+        "type": "file",
+        "md5": "b4f47086db27353365867262f56abcad"
+    },
+    {
+        "path": "/media/posts/25/responsive/images-2026-12-10T100705.373-xs.jpg",
+        "type": "file",
+        "md5": "b4f47086db27353365867262f56abcad"
+    },
+    {
+        "path": "media/posts/26",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/26/images-2026-12-10T100941.322.jpg",
+        "type": "file",
+        "md5": "df162c2bab779a6c5aaca8920eb758f4"
+    },
+    {
+        "path": "/media/posts/26/images-2026-12-10T100945.840.jpg",
+        "type": "file",
+        "md5": "14b865f2361e8e7f12b6084c8389beb4"
+    },
+    {
+        "path": "media/posts/26/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100941.322-2xl.jpg",
+        "type": "file",
+        "md5": "2b0d2f7531e97d0714054b95417932d6"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100941.322-lg.jpg",
+        "type": "file",
+        "md5": "2b0d2f7531e97d0714054b95417932d6"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100941.322-md.jpg",
+        "type": "file",
+        "md5": "2b0d2f7531e97d0714054b95417932d6"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100941.322-sm.jpg",
+        "type": "file",
+        "md5": "2b0d2f7531e97d0714054b95417932d6"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100941.322-xl.jpg",
+        "type": "file",
+        "md5": "2b0d2f7531e97d0714054b95417932d6"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100941.322-xs.jpg",
+        "type": "file",
+        "md5": "2b0d2f7531e97d0714054b95417932d6"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100945.840-2xl.jpg",
+        "type": "file",
+        "md5": "58e0a99afbc9b9e53aa9a323362ae037"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100945.840-lg.jpg",
+        "type": "file",
+        "md5": "58e0a99afbc9b9e53aa9a323362ae037"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100945.840-md.jpg",
+        "type": "file",
+        "md5": "58e0a99afbc9b9e53aa9a323362ae037"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100945.840-sm.jpg",
+        "type": "file",
+        "md5": "58e0a99afbc9b9e53aa9a323362ae037"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100945.840-xl.jpg",
+        "type": "file",
+        "md5": "58e0a99afbc9b9e53aa9a323362ae037"
+    },
+    {
+        "path": "/media/posts/26/responsive/images-2026-12-10T100945.840-xs.jpg",
+        "type": "file",
+        "md5": "58e0a99afbc9b9e53aa9a323362ae037"
+    },
+    {
+        "path": "media/posts/27",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/27/images-2026-12-10T101352.561.jpg",
+        "type": "file",
+        "md5": "0fc69caa31d38f0429bdf3d5ee714c19"
+    },
+    {
+        "path": "/media/posts/27/images-2026-12-10T101356.841.jpg",
+        "type": "file",
+        "md5": "1463f1b733dab655f641c732c7270ddb"
+    },
+    {
+        "path": "media/posts/27/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-2xl.jpg",
+        "type": "file",
+        "md5": "e314fb742b5ca3b0f5a2f31ec7135d53"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-lg.jpg",
+        "type": "file",
+        "md5": "e314fb742b5ca3b0f5a2f31ec7135d53"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-md.jpg",
+        "type": "file",
+        "md5": "e314fb742b5ca3b0f5a2f31ec7135d53"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-sm.jpg",
+        "type": "file",
+        "md5": "e314fb742b5ca3b0f5a2f31ec7135d53"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-xl.jpg",
+        "type": "file",
+        "md5": "e314fb742b5ca3b0f5a2f31ec7135d53"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-xs.jpg",
+        "type": "file",
+        "md5": "e314fb742b5ca3b0f5a2f31ec7135d53"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101356.841-2xl.jpg",
+        "type": "file",
+        "md5": "ca1d8f67ca6add3759a86c14c5f3f5e6"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101356.841-lg.jpg",
+        "type": "file",
+        "md5": "ca1d8f67ca6add3759a86c14c5f3f5e6"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101356.841-md.jpg",
+        "type": "file",
+        "md5": "ca1d8f67ca6add3759a86c14c5f3f5e6"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101356.841-sm.jpg",
+        "type": "file",
+        "md5": "ca1d8f67ca6add3759a86c14c5f3f5e6"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101356.841-xl.jpg",
+        "type": "file",
+        "md5": "ca1d8f67ca6add3759a86c14c5f3f5e6"
+    },
+    {
+        "path": "/media/posts/27/responsive/images-2026-12-10T101356.841-xs.jpg",
+        "type": "file",
+        "md5": "ca1d8f67ca6add3759a86c14c5f3f5e6"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -2045,6 +2305,16 @@
         "md5": "cb6ff29b1cab56974664f2ab033e412c"
     },
     {
+        "path": "natural-elegance-and-practical-style-for-every-interior",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/natural-elegance-and-practical-style-for-every-interior/index.html",
+        "type": "file",
+        "md5": "91722c73bde589960b84593eb9198934"
+    },
+    {
         "path": "natural-fiber-rugs-a-timeless-addition-to-beautiful-interior-spaces",
         "type": "directory",
         "md5": false
@@ -2052,7 +2322,7 @@
     {
         "path": "/natural-fiber-rugs-a-timeless-addition-to-beautiful-interior-spaces/index.html",
         "type": "file",
-        "md5": "63be81b45c34fdfa04df2183d92ab9a7"
+        "md5": "cd2b2c6b1b58d9cad10eb62426f78864"
     },
     {
         "path": "page",
@@ -2067,7 +2337,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "22d86825dabbc42341e8a8b1d2312422"
+        "md5": "61071aeae456695ddc1656ff5b1bfd8d"
     },
     {
         "path": "page/3",
@@ -2077,7 +2347,7 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "f2f4ef7a1b433acec42ebdd42ca01beb"
+        "md5": "67c439e197a206116494070f60b9bbf9"
     },
     {
         "path": "page/4",
@@ -2087,7 +2357,7 @@
     {
         "path": "/page/4/index.html",
         "type": "file",
-        "md5": "aa37ba8d1fe5de2f3d243f7ee499c3e7"
+        "md5": "419fd30c30a019f6aa69279905054785"
     },
     {
         "path": "page/5",
@@ -2097,7 +2367,7 @@
     {
         "path": "/page/5/index.html",
         "type": "file",
-        "md5": "2c9a1d803af25754db4f69d068be703d"
+        "md5": "67f64c0392872858be2b854dbec91894"
     },
     {
         "path": "privacy-policy",
@@ -2117,7 +2387,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "fa1ddc963d971645d7faaa4a2eee665a"
+        "md5": "bb2ac10e7c0468c1767d622e2290271e"
     },
     {
         "path": "sitemap.xsl",
@@ -2147,7 +2417,7 @@
     {
         "path": "/tags/boho-floor-cushions/index.html",
         "type": "file",
-        "md5": "311a1fd898d39e462985764738a374a9"
+        "md5": "18f916e6319d883fc9de9129546ee407"
     },
     {
         "path": "tags/boho-floor-cushions/page",
@@ -2162,7 +2432,7 @@
     {
         "path": "/tags/boho-floor-cushions/page/2/index.html",
         "type": "file",
-        "md5": "bf30639013cb3794119ed7c1d67989cb"
+        "md5": "8a441d10a6044ec67f2edb1f2d0729bc"
     },
     {
         "path": "tags/cable-knit-throw-blankets",
@@ -2202,7 +2472,7 @@
     {
         "path": "/tags/embroidered-accent-pillows/index.html",
         "type": "file",
-        "md5": "9cf15067723fedd723479c4ec7d46df9"
+        "md5": "c9d8ab19f35288c2cfbb40438d9366aa"
     },
     {
         "path": "tags/geometric-wool-rugs",
@@ -2217,7 +2487,7 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "8046fd8ee5bee2dd2cb222988c799966"
+        "md5": "ea43634ed84acc5d88ce0f8826275983"
     },
     {
         "path": "tags/jute-base-rugs",
@@ -2227,7 +2497,7 @@
     {
         "path": "/tags/jute-base-rugs/index.html",
         "type": "file",
-        "md5": "57be2f3b6f2d9ba04bb36b1dda658c85"
+        "md5": "22637f881e7a1346a15b0c9393197b90"
     },
     {
         "path": "tags/knitted-throws-and-pillows",
@@ -2237,7 +2507,7 @@
     {
         "path": "/tags/knitted-throws-and-pillows/index.html",
         "type": "file",
-        "md5": "04676c6302b06742d2630cc715624c16"
+        "md5": "c3a837dfb6d22173c3665749686e5711"
     },
     {
         "path": "tags/large-floor-poufs",
@@ -2257,7 +2527,22 @@
     {
         "path": "/tags/layered-area-rugs/index.html",
         "type": "file",
-        "md5": "60081c602925a08bae6bd0a5a7ea9924"
+        "md5": "f5599fd50f333448076da3c8685043d1"
+    },
+    {
+        "path": "tags/layered-area-rugs/page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "tags/layered-area-rugs/page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/layered-area-rugs/page/2/index.html",
+        "type": "file",
+        "md5": "7e663089627daecb2f21b209be51d039"
     },
     {
         "path": "tags/sheer-linen-curtains",
@@ -2277,7 +2562,7 @@
     {
         "path": "/tags/tufted-floor-pillows/index.html",
         "type": "file",
-        "md5": "a873393beca0975ed915c30a918fed38"
+        "md5": "999282382bba361424b1849095692023"
     },
     {
         "path": "tags/velvet-and-linen-curtains",
@@ -2327,6 +2612,6 @@
     {
         "path": "/transforming-your-living-space-with-comfortable-and-stylish-furniture/index.html",
         "type": "file",
-        "md5": "42e9ac46ba087b6170117eeaf9c07bf7"
+        "md5": "5d9bbab098b6d75af964e730eca76fad"
     }
 ]
