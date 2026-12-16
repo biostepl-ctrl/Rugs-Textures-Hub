@@ -2,7 +2,7 @@
     {
         "path": "404.html",
         "type": "file",
-        "md5": "3b78b6aa3610a5ea060a189f026ab8d1"
+        "md5": "9c6603733823ad15ff66765baa2a11b2"
     },
     {
         "path": "a-stylish-and-comfortable-addition-to-modern-living-spaces",
@@ -12,7 +12,7 @@
     {
         "path": "/a-stylish-and-comfortable-addition-to-modern-living-spaces/index.html",
         "type": "file",
-        "md5": "ad0642efc21557fd368af2467f4a08f0"
+        "md5": "4eb5c9672b75989c4c86bc64fde1d311"
     },
     {
         "path": "about-us",
@@ -22,7 +22,7 @@
     {
         "path": "/about-us/index.html",
         "type": "file",
-        "md5": "76827cfb184a0be3ee43e5f03bc85936"
+        "md5": "04eda97453b45a13059adb3e597539e5"
     },
     {
         "path": "add-color-texture-and-personality-to-your-home",
@@ -32,7 +32,17 @@
     {
         "path": "/add-color-texture-and-personality-to-your-home/index.html",
         "type": "file",
-        "md5": "cd2977d9050c4a68df63190347bcc91a"
+        "md5": "180f7e4efe691cdef612fa181ff4ddaa"
+    },
+    {
+        "path": "adding-color-character-and-timeless-charm-to-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/adding-color-character-and-timeless-charm-to-your-home/index.html",
+        "type": "file",
+        "md5": "ff2ec7203e81eb9af326c9d18c9a653b"
     },
     {
         "path": "adding-comfort-and-versatility-to-modern-living-spaces",
@@ -42,7 +52,7 @@
     {
         "path": "/adding-comfort-and-versatility-to-modern-living-spaces/index.html",
         "type": "file",
-        "md5": "500032bac5aaa464c95a664aae71311d"
+        "md5": "f58d83f0275ee430351cd5b50843f1e8"
     },
     {
         "path": "adding-personality-and-elegance-to-your-home-with-decorative-textiles",
@@ -52,7 +62,7 @@
     {
         "path": "/adding-personality-and-elegance-to-your-home-with-decorative-textiles/index.html",
         "type": "file",
-        "md5": "41da3befaf109bbf5b89b30a7cd3007c"
+        "md5": "b2f842d552b38ab43b2a58f6123018ff"
     },
     {
         "path": "assets",
@@ -72,17 +82,32 @@
     {
         "path": "/assets/css/main.css",
         "type": "file",
-        "md5": "6d9000775b1756a0b51a27715646d760"
+        "md5": "99a9c549237f04b501682ead35569509"
     },
     {
         "path": "/assets/css/style.css",
         "type": "file",
-        "md5": "03261f84e6f84409c82c567b69aaa1be"
+        "md5": "0dbe2aa6ff68ee10c9eaf9a26e93ae05"
     },
     {
         "path": "assets/dynamic",
         "type": "directory",
         "md5": false
+    },
+    {
+        "path": "assets/dynamic/fonts",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/dynamic/fonts/aleo",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/dynamic/fonts/aleo/aleo.woff2",
+        "type": "file",
+        "md5": "d972168af4846da95cd20803fd9e9b8b"
     },
     {
         "path": "assets/js",
@@ -92,12 +117,12 @@
     {
         "path": "/assets/js/scripts.js",
         "type": "file",
-        "md5": "7e7780e1d650c47f332874d0585b2989"
+        "md5": "bbe9995f7e2156956f75b2b1201a8dc8"
     },
     {
         "path": "/assets/js/scripts.min.js",
         "type": "file",
-        "md5": "548663b90e1600fd2c2dd54433d04b71"
+        "md5": "b2d91bcadbf5db401b76eb5bb3092eb7"
     },
     {
         "path": "/assets/js/svg-fix.js",
@@ -107,7 +132,7 @@
     {
         "path": "/assets/js/svg-map.js",
         "type": "file",
-        "md5": "f0c119fe4ab4e9bba79dea32d15e32df"
+        "md5": "edadc70a4de28c12ca24735b42f0f99d"
     },
     {
         "path": "assets/svg",
@@ -117,7 +142,7 @@
     {
         "path": "/assets/svg/svg-map.svg",
         "type": "file",
-        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+        "md5": "92c2948f54b3fbcc72bd7c6755b6efea"
     },
     {
         "path": "authors",
@@ -132,7 +157,7 @@
     {
         "path": "/authors/marie-e-tyler/index.html",
         "type": "file",
-        "md5": "a2c9ad311723089f23b5f9205ba212e0"
+        "md5": "581838ba78f792e38d596c7601a0c309"
     },
     {
         "path": "authors/marie-e-tyler/page",
@@ -147,7 +172,7 @@
     {
         "path": "/authors/marie-e-tyler/page/2/index.html",
         "type": "file",
-        "md5": "d6a6d29e9750242a85bc33871362e371"
+        "md5": "5af56ad06e76b0a7f6e059f6038dc4da"
     },
     {
         "path": "authors/marie-e-tyler/page/3",
@@ -157,7 +182,7 @@
     {
         "path": "/authors/marie-e-tyler/page/3/index.html",
         "type": "file",
-        "md5": "219e2cf430c4ae14c6440bc11da3a946"
+        "md5": "aad5e60d1bba00a2ba02f32d93f50efc"
     },
     {
         "path": "authors/marie-e-tyler/page/4",
@@ -167,17 +192,17 @@
     {
         "path": "/authors/marie-e-tyler/page/4/index.html",
         "type": "file",
-        "md5": "aba78a444475c8dd998cd4ea80e07d82"
+        "md5": "0f20f8b497fe2e195255515b41b7306d"
     },
     {
-        "path": "authors/marie-e-tyler/page/5",
+        "path": "bringing-natural-elegance-and-soft-light-into-your-home",
         "type": "directory",
         "md5": false
     },
     {
-        "path": "/authors/marie-e-tyler/page/5/index.html",
+        "path": "/bringing-natural-elegance-and-soft-light-into-your-home/index.html",
         "type": "file",
-        "md5": "a535442228589c8cc1d77a900efb3921"
+        "md5": "536b6c363f713628aa615b2dea08c7a6"
     },
     {
         "path": "bringing-timeless-charm-and-modern-comfort-into-your-home",
@@ -187,7 +212,7 @@
     {
         "path": "/bringing-timeless-charm-and-modern-comfort-into-your-home/index.html",
         "type": "file",
-        "md5": "6636f1f8c5484e849a770b320713ff48"
+        "md5": "3d47e73783323fd5d38e46164acdc0e1"
     },
     {
         "path": "bringing-warmth-and-texture-into-your-home-with-cozy-decorative-textiles",
@@ -197,7 +222,7 @@
     {
         "path": "/bringing-warmth-and-texture-into-your-home-with-cozy-decorative-textiles/index.html",
         "type": "file",
-        "md5": "c97b8fda0a16249a67c334e386a02d62"
+        "md5": "fda285a50037b97235165dd2181cdf19"
     },
     {
         "path": "comfortable-floor-seating-ideas-for-a-stylish-and-welcoming-home",
@@ -207,7 +232,7 @@
     {
         "path": "/comfortable-floor-seating-ideas-for-a-stylish-and-welcoming-home/index.html",
         "type": "file",
-        "md5": "b5c74978b191086466a4e03282b91f45"
+        "md5": "f1d87d50869aefee8e5971e541534662"
     },
     {
         "path": "contact-us",
@@ -217,7 +242,7 @@
     {
         "path": "/contact-us/index.html",
         "type": "file",
-        "md5": "db2e7cab233b8e1535dab4f684f0dba5"
+        "md5": "c93d139b29d60d7a38a312b0a365035b"
     },
     {
         "path": "creating-a-cozy-and-inviting-home-with-beautiful-textured-accessories",
@@ -227,7 +252,7 @@
     {
         "path": "/creating-a-cozy-and-inviting-home-with-beautiful-textured-accessories/index.html",
         "type": "file",
-        "md5": "c8748f9598c5fa5c937523333d2bc87d"
+        "md5": "bc90175df014524af7569649a3f81363"
     },
     {
         "path": "creating-a-cozy-and-inviting-home-with-beautiful-textures",
@@ -237,7 +262,7 @@
     {
         "path": "/creating-a-cozy-and-inviting-home-with-beautiful-textures/index.html",
         "type": "file",
-        "md5": "8b462748aa946d6ebc7d837ae85fcc56"
+        "md5": "9d47295321caa7872c313a02f0cedcef"
     },
     {
         "path": "creating-a-light-and-airy-home-with-natural-window-treatments",
@@ -247,7 +272,7 @@
     {
         "path": "/creating-a-light-and-airy-home-with-natural-window-treatments/index.html",
         "type": "file",
-        "md5": "8b5ad24d0f88a4d902ff92f72a54c5a5"
+        "md5": "3f403cfa309b6fa36602c32e4137df59"
     },
     {
         "path": "creating-a-luxurious-and-comfortable-home-with-elegant-window-treatments",
@@ -257,7 +282,7 @@
     {
         "path": "/creating-a-luxurious-and-comfortable-home-with-elegant-window-treatments/index.html",
         "type": "file",
-        "md5": "36fd07de185d67ca713770d3167eccf0"
+        "md5": "205512565abd76eb7cba1a701ff4e49b"
     },
     {
         "path": "creative-seating-ideas-to-make-your-home-more-comfortable-and-inviting",
@@ -267,7 +292,7 @@
     {
         "path": "/creative-seating-ideas-to-make-your-home-more-comfortable-and-inviting/index.html",
         "type": "file",
-        "md5": "211953582f4a4a9a3fd1c4d8dee96059"
+        "md5": "867bffa5864cc8234a5db40a876b0007"
     },
     {
         "path": "creative-ways-to-make-your-home-more-comfortable-with-decorative-floor-seating",
@@ -277,7 +302,7 @@
     {
         "path": "/creative-ways-to-make-your-home-more-comfortable-with-decorative-floor-seating/index.html",
         "type": "file",
-        "md5": "8beaffc611ea1757fafc2f9e83550615"
+        "md5": "bdd6d167de17080065ad5bb7248d6033"
     },
     {
         "path": "creative-window-treatment-ideas-for-a-stylish-and-functional-home",
@@ -287,7 +312,7 @@
     {
         "path": "/creative-window-treatment-ideas-for-a-stylish-and-functional-home/index.html",
         "type": "file",
-        "md5": "e1e6f785f962ab61ccf6c8e73be534de"
+        "md5": "b5c75c77b1580c4c6043a1621ffeb05c"
     },
     {
         "path": "elegant-floor-seating-ideas-to-transform-your-home-interior",
@@ -297,7 +322,7 @@
     {
         "path": "/elegant-floor-seating-ideas-to-transform-your-home-interior/index.html",
         "type": "file",
-        "md5": "eac0c89544bb8f421bcac181cb02d473"
+        "md5": "e8c7d58f74db6875ec7c0bade99d0aa0"
     },
     {
         "path": "elegant-window-treatments-for-a-comfortable-and-stylish-home",
@@ -307,17 +332,17 @@
     {
         "path": "/elegant-window-treatments-for-a-comfortable-and-stylish-home/index.html",
         "type": "file",
-        "md5": "1bb071abe744c559bcbb31e00fe857cb"
+        "md5": "fbb763e2cf770a9a939eb370d7bfa15b"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "2d3c1d65833c60a34fdc08faba8a22e7"
+        "md5": "59a3dbb9a5015b2dbd940fcde540dca0"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "7a6b0b7490d10fe42a3f4ff325a43beb"
+        "md5": "6df498cf6604ee254244a3852dd041c9"
     },
     {
         "path": "how-decorative-cushions-can-transform-the-look-of-your-living-space",
@@ -327,7 +352,7 @@
     {
         "path": "/how-decorative-cushions-can-transform-the-look-of-your-living-space/index.html",
         "type": "file",
-        "md5": "3d3ef3f9da28b16f5b718238df507eae"
+        "md5": "3a5085be1790244032c4def1bd0c99d8"
     },
     {
         "path": "how-to-add-warmth-and-personality-to-your-home-with-patterned-floor-coverings",
@@ -337,7 +362,7 @@
     {
         "path": "/how-to-add-warmth-and-personality-to-your-home-with-patterned-floor-coverings/index.html",
         "type": "file",
-        "md5": "35c9eff99ebb967cb529fa1fd39b46c5"
+        "md5": "9dbf5e7cd13f1d7e0c15b615980a12e5"
     },
     {
         "path": "how-to-create-beautiful-and-functional-window-treatments-for-every-room",
@@ -347,12 +372,12 @@
     {
         "path": "/how-to-create-beautiful-and-functional-window-treatments-for-every-room/index.html",
         "type": "file",
-        "md5": "a20ceb3712fb44266baf176035a627b8"
+        "md5": "f89497fb8210aa80662a95ab32cc351c"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "66be6167b420e020169d9cb10f58f681"
+        "md5": "3bbb5c8e7c40ef9c4fb6dbea7e88c1d1"
     },
     {
         "path": "media",
@@ -385,16 +410,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/10/responsive/images-2026-11-15T204631.381-2xl.jpg",
-        "type": "file",
-        "md5": "5875213eaed6dc1c5136c33e511fb069"
-    },
-    {
-        "path": "/media/posts/10/responsive/images-2026-11-15T204631.381-lg.jpg",
-        "type": "file",
-        "md5": "5875213eaed6dc1c5136c33e511fb069"
-    },
-    {
         "path": "/media/posts/10/responsive/images-2026-11-15T204631.381-md.jpg",
         "type": "file",
         "md5": "5875213eaed6dc1c5136c33e511fb069"
@@ -412,17 +427,7 @@
     {
         "path": "/media/posts/10/responsive/images-2026-11-15T204631.381-xs.jpg",
         "type": "file",
-        "md5": "5875213eaed6dc1c5136c33e511fb069"
-    },
-    {
-        "path": "/media/posts/10/responsive/images-2026-11-15T204636.571-2xl.jpg",
-        "type": "file",
-        "md5": "8f903d6d5c6294f40e3bde7f722abd0a"
-    },
-    {
-        "path": "/media/posts/10/responsive/images-2026-11-15T204636.571-lg.jpg",
-        "type": "file",
-        "md5": "8f903d6d5c6294f40e3bde7f722abd0a"
+        "md5": "01153e40ff23fffa0297ebea55b06448"
     },
     {
         "path": "/media/posts/10/responsive/images-2026-11-15T204636.571-md.jpg",
@@ -442,7 +447,7 @@
     {
         "path": "/media/posts/10/responsive/images-2026-11-15T204636.571-xs.jpg",
         "type": "file",
-        "md5": "8f903d6d5c6294f40e3bde7f722abd0a"
+        "md5": "5efefcc7cccf0540bc4f654caf63c65e"
     },
     {
         "path": "media/posts/11",
@@ -465,16 +470,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/11/responsive/images-2026-11-15T205106.341-2xl.jpg",
-        "type": "file",
-        "md5": "2801bcfd83445f0e6e2394e6ac18626d"
-    },
-    {
-        "path": "/media/posts/11/responsive/images-2026-11-15T205106.341-lg.jpg",
-        "type": "file",
-        "md5": "2801bcfd83445f0e6e2394e6ac18626d"
-    },
-    {
         "path": "/media/posts/11/responsive/images-2026-11-15T205106.341-md.jpg",
         "type": "file",
         "md5": "2801bcfd83445f0e6e2394e6ac18626d"
@@ -492,17 +487,7 @@
     {
         "path": "/media/posts/11/responsive/images-2026-11-15T205106.341-xs.jpg",
         "type": "file",
-        "md5": "2801bcfd83445f0e6e2394e6ac18626d"
-    },
-    {
-        "path": "/media/posts/11/responsive/images-2026-11-15T205118.898-2xl.jpg",
-        "type": "file",
-        "md5": "3480dd9ae98370f2f9752eda555fe41c"
-    },
-    {
-        "path": "/media/posts/11/responsive/images-2026-11-15T205118.898-lg.jpg",
-        "type": "file",
-        "md5": "3480dd9ae98370f2f9752eda555fe41c"
+        "md5": "649cc9e86b5376f7fc5c700c579c073d"
     },
     {
         "path": "/media/posts/11/responsive/images-2026-11-15T205118.898-md.jpg",
@@ -512,7 +497,7 @@
     {
         "path": "/media/posts/11/responsive/images-2026-11-15T205118.898-sm.jpg",
         "type": "file",
-        "md5": "3480dd9ae98370f2f9752eda555fe41c"
+        "md5": "a952d442ade745def6e9a3a685bd7ebe"
     },
     {
         "path": "/media/posts/11/responsive/images-2026-11-15T205118.898-xl.jpg",
@@ -522,7 +507,7 @@
     {
         "path": "/media/posts/11/responsive/images-2026-11-15T205118.898-xs.jpg",
         "type": "file",
-        "md5": "3480dd9ae98370f2f9752eda555fe41c"
+        "md5": "863d0ced11af8e2240e92c0941c6a559"
     },
     {
         "path": "media/posts/12",
@@ -545,16 +530,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/12/responsive/images-2026-11-15T205459.895-2xl.jpg",
-        "type": "file",
-        "md5": "59ba01fffe161fa98fd6a6f0d9f5e626"
-    },
-    {
-        "path": "/media/posts/12/responsive/images-2026-11-15T205459.895-lg.jpg",
-        "type": "file",
-        "md5": "59ba01fffe161fa98fd6a6f0d9f5e626"
-    },
-    {
         "path": "/media/posts/12/responsive/images-2026-11-15T205459.895-md.jpg",
         "type": "file",
         "md5": "59ba01fffe161fa98fd6a6f0d9f5e626"
@@ -572,17 +547,7 @@
     {
         "path": "/media/posts/12/responsive/images-2026-11-15T205459.895-xs.jpg",
         "type": "file",
-        "md5": "59ba01fffe161fa98fd6a6f0d9f5e626"
-    },
-    {
-        "path": "/media/posts/12/responsive/images-2026-11-15T205505.130-2xl.jpg",
-        "type": "file",
-        "md5": "bd76215d73b574dbc284a51611aed279"
-    },
-    {
-        "path": "/media/posts/12/responsive/images-2026-11-15T205505.130-lg.jpg",
-        "type": "file",
-        "md5": "bd76215d73b574dbc284a51611aed279"
+        "md5": "5b66933b1aa9a94f4d78c83fdb36a9ca"
     },
     {
         "path": "/media/posts/12/responsive/images-2026-11-15T205505.130-md.jpg",
@@ -592,7 +557,7 @@
     {
         "path": "/media/posts/12/responsive/images-2026-11-15T205505.130-sm.jpg",
         "type": "file",
-        "md5": "bd76215d73b574dbc284a51611aed279"
+        "md5": "ab97a63ebaef5d337b853fea1be4aa78"
     },
     {
         "path": "/media/posts/12/responsive/images-2026-11-15T205505.130-xl.jpg",
@@ -602,7 +567,7 @@
     {
         "path": "/media/posts/12/responsive/images-2026-11-15T205505.130-xs.jpg",
         "type": "file",
-        "md5": "bd76215d73b574dbc284a51611aed279"
+        "md5": "2acbc9d4e477b433a144c6509b5d1713"
     },
     {
         "path": "media/posts/13",
@@ -625,16 +590,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/13/responsive/images-2026-11-15T205803.286-2xl.jpg",
-        "type": "file",
-        "md5": "d3165441305863dd5b710a40112600ca"
-    },
-    {
-        "path": "/media/posts/13/responsive/images-2026-11-15T205803.286-lg.jpg",
-        "type": "file",
-        "md5": "d3165441305863dd5b710a40112600ca"
-    },
-    {
         "path": "/media/posts/13/responsive/images-2026-11-15T205803.286-md.jpg",
         "type": "file",
         "md5": "d3165441305863dd5b710a40112600ca"
@@ -652,17 +607,7 @@
     {
         "path": "/media/posts/13/responsive/images-2026-11-15T205803.286-xs.jpg",
         "type": "file",
-        "md5": "d3165441305863dd5b710a40112600ca"
-    },
-    {
-        "path": "/media/posts/13/responsive/images-2026-11-15T205807.894-2xl.jpg",
-        "type": "file",
-        "md5": "1597d377e8b95f7b8d298c2445a37a3d"
-    },
-    {
-        "path": "/media/posts/13/responsive/images-2026-11-15T205807.894-lg.jpg",
-        "type": "file",
-        "md5": "1597d377e8b95f7b8d298c2445a37a3d"
+        "md5": "47c50d9770b2eb48909f2608f40e0528"
     },
     {
         "path": "/media/posts/13/responsive/images-2026-11-15T205807.894-md.jpg",
@@ -682,7 +627,7 @@
     {
         "path": "/media/posts/13/responsive/images-2026-11-15T205807.894-xs.jpg",
         "type": "file",
-        "md5": "1597d377e8b95f7b8d298c2445a37a3d"
+        "md5": "218838a7325cb87c021984c9dd8d11f4"
     },
     {
         "path": "media/posts/14",
@@ -705,16 +650,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/14/responsive/images-2026-11-15T210152.996-2-2xl.jpg",
-        "type": "file",
-        "md5": "26bdac28edc32a513ad3b494aabd373b"
-    },
-    {
-        "path": "/media/posts/14/responsive/images-2026-11-15T210152.996-2-lg.jpg",
-        "type": "file",
-        "md5": "26bdac28edc32a513ad3b494aabd373b"
-    },
-    {
         "path": "/media/posts/14/responsive/images-2026-11-15T210152.996-2-md.jpg",
         "type": "file",
         "md5": "26bdac28edc32a513ad3b494aabd373b"
@@ -731,16 +666,6 @@
     },
     {
         "path": "/media/posts/14/responsive/images-2026-11-15T210152.996-2-xs.jpg",
-        "type": "file",
-        "md5": "26bdac28edc32a513ad3b494aabd373b"
-    },
-    {
-        "path": "/media/posts/14/responsive/images-2026-11-15T210152.996-2xl.jpg",
-        "type": "file",
-        "md5": "26bdac28edc32a513ad3b494aabd373b"
-    },
-    {
-        "path": "/media/posts/14/responsive/images-2026-11-15T210152.996-lg.jpg",
         "type": "file",
         "md5": "26bdac28edc32a513ad3b494aabd373b"
     },
@@ -785,16 +710,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/15/responsive/images-2026-11-15T210519.717-2-2xl.jpg",
-        "type": "file",
-        "md5": "1d0b049c7ec73bb0839c2ac74f345d8d"
-    },
-    {
-        "path": "/media/posts/15/responsive/images-2026-11-15T210519.717-2-lg.jpg",
-        "type": "file",
-        "md5": "1d0b049c7ec73bb0839c2ac74f345d8d"
-    },
-    {
         "path": "/media/posts/15/responsive/images-2026-11-15T210519.717-2-md.jpg",
         "type": "file",
         "md5": "1d0b049c7ec73bb0839c2ac74f345d8d"
@@ -811,16 +726,6 @@
     },
     {
         "path": "/media/posts/15/responsive/images-2026-11-15T210519.717-2-xs.jpg",
-        "type": "file",
-        "md5": "1d0b049c7ec73bb0839c2ac74f345d8d"
-    },
-    {
-        "path": "/media/posts/15/responsive/images-2026-11-15T210519.717-2xl.jpg",
-        "type": "file",
-        "md5": "1d0b049c7ec73bb0839c2ac74f345d8d"
-    },
-    {
-        "path": "/media/posts/15/responsive/images-2026-11-15T210519.717-lg.jpg",
         "type": "file",
         "md5": "1d0b049c7ec73bb0839c2ac74f345d8d"
     },
@@ -865,16 +770,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/16/responsive/images-2026-11-23T071741.023-2xl.jpg",
-        "type": "file",
-        "md5": "55a499ceb72ef8bd4de994e16c17fb26"
-    },
-    {
-        "path": "/media/posts/16/responsive/images-2026-11-23T071741.023-lg.jpg",
-        "type": "file",
-        "md5": "55a499ceb72ef8bd4de994e16c17fb26"
-    },
-    {
         "path": "/media/posts/16/responsive/images-2026-11-23T071741.023-md.jpg",
         "type": "file",
         "md5": "55a499ceb72ef8bd4de994e16c17fb26"
@@ -882,7 +777,7 @@
     {
         "path": "/media/posts/16/responsive/images-2026-11-23T071741.023-sm.jpg",
         "type": "file",
-        "md5": "55a499ceb72ef8bd4de994e16c17fb26"
+        "md5": "4f58116efe50d6329cf63e34dd7fdead"
     },
     {
         "path": "/media/posts/16/responsive/images-2026-11-23T071741.023-xl.jpg",
@@ -892,17 +787,7 @@
     {
         "path": "/media/posts/16/responsive/images-2026-11-23T071741.023-xs.jpg",
         "type": "file",
-        "md5": "ed9c22a9919cd3b891a5f9eb240d26fd"
-    },
-    {
-        "path": "/media/posts/16/responsive/images-2026-11-23T071750.095-2xl.jpg",
-        "type": "file",
-        "md5": "98f80c571c9eaf2a5122468242b64012"
-    },
-    {
-        "path": "/media/posts/16/responsive/images-2026-11-23T071750.095-lg.jpg",
-        "type": "file",
-        "md5": "98f80c571c9eaf2a5122468242b64012"
+        "md5": "1f5a49ff5125e8d2834628568ac51268"
     },
     {
         "path": "/media/posts/16/responsive/images-2026-11-23T071750.095-md.jpg",
@@ -922,7 +807,7 @@
     {
         "path": "/media/posts/16/responsive/images-2026-11-23T071750.095-xs.jpg",
         "type": "file",
-        "md5": "98f80c571c9eaf2a5122468242b64012"
+        "md5": "7efb8c51062fe2183bf65ccd83e97799"
     },
     {
         "path": "media/posts/17",
@@ -940,16 +825,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/17/responsive/images-2026-11-25T215817.821-2xl.jpg",
-        "type": "file",
-        "md5": "2b66580a091225ffef28de53048cb906"
-    },
-    {
-        "path": "/media/posts/17/responsive/images-2026-11-25T215817.821-lg.jpg",
-        "type": "file",
-        "md5": "2b66580a091225ffef28de53048cb906"
-    },
-    {
         "path": "/media/posts/17/responsive/images-2026-11-25T215817.821-md.jpg",
         "type": "file",
         "md5": "2b66580a091225ffef28de53048cb906"
@@ -957,7 +832,7 @@
     {
         "path": "/media/posts/17/responsive/images-2026-11-25T215817.821-sm.jpg",
         "type": "file",
-        "md5": "2b66580a091225ffef28de53048cb906"
+        "md5": "608181fe7e74a8e28cf0576515a8f384"
     },
     {
         "path": "/media/posts/17/responsive/images-2026-11-25T215817.821-xl.jpg",
@@ -967,7 +842,7 @@
     {
         "path": "/media/posts/17/responsive/images-2026-11-25T215817.821-xs.jpg",
         "type": "file",
-        "md5": "2b66580a091225ffef28de53048cb906"
+        "md5": "c8446c773295b3fa172ba96f60f07198"
     },
     {
         "path": "media/posts/18",
@@ -990,16 +865,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-2-2xl.jpg",
-        "type": "file",
-        "md5": "1dfc956f1aa67b999cdb1b888355b3f8"
-    },
-    {
-        "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-2-lg.jpg",
-        "type": "file",
-        "md5": "1dfc956f1aa67b999cdb1b888355b3f8"
-    },
-    {
         "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-2-md.jpg",
         "type": "file",
         "md5": "1dfc956f1aa67b999cdb1b888355b3f8"
@@ -1007,7 +872,7 @@
     {
         "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-2-sm.jpg",
         "type": "file",
-        "md5": "1dfc956f1aa67b999cdb1b888355b3f8"
+        "md5": "45ead653739aa9139ba9a9a9de442d20"
     },
     {
         "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-2-xl.jpg",
@@ -1017,17 +882,7 @@
     {
         "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-2-xs.jpg",
         "type": "file",
-        "md5": "1dfc956f1aa67b999cdb1b888355b3f8"
-    },
-    {
-        "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-2xl.jpg",
-        "type": "file",
-        "md5": "1dfc956f1aa67b999cdb1b888355b3f8"
-    },
-    {
-        "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-lg.jpg",
-        "type": "file",
-        "md5": "1dfc956f1aa67b999cdb1b888355b3f8"
+        "md5": "785d18aa0e09f9726195c60164f897cf"
     },
     {
         "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-md.jpg",
@@ -1037,7 +892,7 @@
     {
         "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-sm.jpg",
         "type": "file",
-        "md5": "1dfc956f1aa67b999cdb1b888355b3f8"
+        "md5": "45ead653739aa9139ba9a9a9de442d20"
     },
     {
         "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-xl.jpg",
@@ -1047,7 +902,7 @@
     {
         "path": "/media/posts/18/responsive/images-2026-11-29T070822.380-xs.jpg",
         "type": "file",
-        "md5": "1dfc956f1aa67b999cdb1b888355b3f8"
+        "md5": "785d18aa0e09f9726195c60164f897cf"
     },
     {
         "path": "media/posts/19",
@@ -1070,16 +925,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/19/responsive/images-2026-11-29T071637.580-2-2xl.jpg",
-        "type": "file",
-        "md5": "577be65b5b97e3109cf3704f4e5164fc"
-    },
-    {
-        "path": "/media/posts/19/responsive/images-2026-11-29T071637.580-2-lg.jpg",
-        "type": "file",
-        "md5": "577be65b5b97e3109cf3704f4e5164fc"
-    },
-    {
         "path": "/media/posts/19/responsive/images-2026-11-29T071637.580-2-md.jpg",
         "type": "file",
         "md5": "577be65b5b97e3109cf3704f4e5164fc"
@@ -1097,17 +942,7 @@
     {
         "path": "/media/posts/19/responsive/images-2026-11-29T071637.580-2-xs.jpg",
         "type": "file",
-        "md5": "577be65b5b97e3109cf3704f4e5164fc"
-    },
-    {
-        "path": "/media/posts/19/responsive/images-2026-11-29T071637.580-2xl.jpg",
-        "type": "file",
-        "md5": "577be65b5b97e3109cf3704f4e5164fc"
-    },
-    {
-        "path": "/media/posts/19/responsive/images-2026-11-29T071637.580-lg.jpg",
-        "type": "file",
-        "md5": "577be65b5b97e3109cf3704f4e5164fc"
+        "md5": "ec6cf3e21b825ba0591f255be4d62f4b"
     },
     {
         "path": "/media/posts/19/responsive/images-2026-11-29T071637.580-md.jpg",
@@ -1127,7 +962,7 @@
     {
         "path": "/media/posts/19/responsive/images-2026-11-29T071637.580-xs.jpg",
         "type": "file",
-        "md5": "577be65b5b97e3109cf3704f4e5164fc"
+        "md5": "ec6cf3e21b825ba0591f255be4d62f4b"
     },
     {
         "path": "media/posts/20",
@@ -1150,16 +985,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-2-2xl.jpg",
-        "type": "file",
-        "md5": "5cc7d77de110fd5f48c6b27c786b4a5b"
-    },
-    {
-        "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-2-lg.jpg",
-        "type": "file",
-        "md5": "5cc7d77de110fd5f48c6b27c786b4a5b"
-    },
-    {
         "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-2-md.jpg",
         "type": "file",
         "md5": "5cc7d77de110fd5f48c6b27c786b4a5b"
@@ -1167,7 +992,7 @@
     {
         "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-2-sm.jpg",
         "type": "file",
-        "md5": "5cc7d77de110fd5f48c6b27c786b4a5b"
+        "md5": "490c13c77dcc84ec858e85f4c5f8ddad"
     },
     {
         "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-2-xl.jpg",
@@ -1177,17 +1002,7 @@
     {
         "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-2-xs.jpg",
         "type": "file",
-        "md5": "827d7d882f2c73e63992b2e8f57be9e2"
-    },
-    {
-        "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-2xl.jpg",
-        "type": "file",
-        "md5": "5cc7d77de110fd5f48c6b27c786b4a5b"
-    },
-    {
-        "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-lg.jpg",
-        "type": "file",
-        "md5": "5cc7d77de110fd5f48c6b27c786b4a5b"
+        "md5": "4cea3408147833b2aff22b239d34cbc0"
     },
     {
         "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-md.jpg",
@@ -1197,7 +1012,7 @@
     {
         "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-sm.jpg",
         "type": "file",
-        "md5": "5cc7d77de110fd5f48c6b27c786b4a5b"
+        "md5": "490c13c77dcc84ec858e85f4c5f8ddad"
     },
     {
         "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-xl.jpg",
@@ -1207,7 +1022,7 @@
     {
         "path": "/media/posts/20/responsive/images-2026-11-29T072039.880-xs.jpg",
         "type": "file",
-        "md5": "827d7d882f2c73e63992b2e8f57be9e2"
+        "md5": "4cea3408147833b2aff22b239d34cbc0"
     },
     {
         "path": "media/posts/21",
@@ -1230,16 +1045,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/21/responsive/images-2026-12-03T203512.513-2xl.jpg",
-        "type": "file",
-        "md5": "5e802b5762b86bb43a14fbaa55a2d525"
-    },
-    {
-        "path": "/media/posts/21/responsive/images-2026-12-03T203512.513-lg.jpg",
-        "type": "file",
-        "md5": "5e802b5762b86bb43a14fbaa55a2d525"
-    },
-    {
         "path": "/media/posts/21/responsive/images-2026-12-03T203512.513-md.jpg",
         "type": "file",
         "md5": "5e802b5762b86bb43a14fbaa55a2d525"
@@ -1247,7 +1052,7 @@
     {
         "path": "/media/posts/21/responsive/images-2026-12-03T203512.513-sm.jpg",
         "type": "file",
-        "md5": "5e802b5762b86bb43a14fbaa55a2d525"
+        "md5": "6a1203feccacf77bccd692e5ced91dec"
     },
     {
         "path": "/media/posts/21/responsive/images-2026-12-03T203512.513-xl.jpg",
@@ -1257,17 +1062,7 @@
     {
         "path": "/media/posts/21/responsive/images-2026-12-03T203512.513-xs.jpg",
         "type": "file",
-        "md5": "5e802b5762b86bb43a14fbaa55a2d525"
-    },
-    {
-        "path": "/media/posts/21/responsive/images-2026-12-03T203521.422-2xl.jpg",
-        "type": "file",
-        "md5": "433e6c8b6a99d4620f7084928c268f4b"
-    },
-    {
-        "path": "/media/posts/21/responsive/images-2026-12-03T203521.422-lg.jpg",
-        "type": "file",
-        "md5": "433e6c8b6a99d4620f7084928c268f4b"
+        "md5": "3e2c1d19f850d7c21e07c6cb3f6e7c84"
     },
     {
         "path": "/media/posts/21/responsive/images-2026-12-03T203521.422-md.jpg",
@@ -1287,7 +1082,7 @@
     {
         "path": "/media/posts/21/responsive/images-2026-12-03T203521.422-xs.jpg",
         "type": "file",
-        "md5": "433e6c8b6a99d4620f7084928c268f4b"
+        "md5": "d9e93a4829f3b0b2f4e2afdc1d1a88a8"
     },
     {
         "path": "media/posts/22",
@@ -1310,16 +1105,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/22/responsive/images-2026-12-03T203521.422-2xl.jpg",
-        "type": "file",
-        "md5": "433e6c8b6a99d4620f7084928c268f4b"
-    },
-    {
-        "path": "/media/posts/22/responsive/images-2026-12-03T203521.422-lg.jpg",
-        "type": "file",
-        "md5": "433e6c8b6a99d4620f7084928c268f4b"
-    },
-    {
         "path": "/media/posts/22/responsive/images-2026-12-03T203521.422-md.jpg",
         "type": "file",
         "md5": "433e6c8b6a99d4620f7084928c268f4b"
@@ -1337,17 +1122,7 @@
     {
         "path": "/media/posts/22/responsive/images-2026-12-03T203521.422-xs.jpg",
         "type": "file",
-        "md5": "433e6c8b6a99d4620f7084928c268f4b"
-    },
-    {
-        "path": "/media/posts/22/responsive/images-2026-12-03T204050.356-2xl.jpg",
-        "type": "file",
-        "md5": "a0af5b238f16ad985e8ed2db41b66f21"
-    },
-    {
-        "path": "/media/posts/22/responsive/images-2026-12-03T204050.356-lg.jpg",
-        "type": "file",
-        "md5": "a0af5b238f16ad985e8ed2db41b66f21"
+        "md5": "d9e93a4829f3b0b2f4e2afdc1d1a88a8"
     },
     {
         "path": "/media/posts/22/responsive/images-2026-12-03T204050.356-md.jpg",
@@ -1357,7 +1132,7 @@
     {
         "path": "/media/posts/22/responsive/images-2026-12-03T204050.356-sm.jpg",
         "type": "file",
-        "md5": "a0af5b238f16ad985e8ed2db41b66f21"
+        "md5": "a6b534b8f284eb3826b1211575aa33ed"
     },
     {
         "path": "/media/posts/22/responsive/images-2026-12-03T204050.356-xl.jpg",
@@ -1367,7 +1142,7 @@
     {
         "path": "/media/posts/22/responsive/images-2026-12-03T204050.356-xs.jpg",
         "type": "file",
-        "md5": "a0af5b238f16ad985e8ed2db41b66f21"
+        "md5": "80183c0f6ed6ccb2f4a81c702b403def"
     },
     {
         "path": "media/posts/23",
@@ -1390,16 +1165,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/23/responsive/71Ckdc1SblL._AC_SX569_-2xl.jpg",
-        "type": "file",
-        "md5": "112b89b190f5dd453911ed5baf8ca523"
-    },
-    {
-        "path": "/media/posts/23/responsive/71Ckdc1SblL._AC_SX569_-lg.jpg",
-        "type": "file",
-        "md5": "112b89b190f5dd453911ed5baf8ca523"
-    },
-    {
         "path": "/media/posts/23/responsive/71Ckdc1SblL._AC_SX569_-md.jpg",
         "type": "file",
         "md5": "112b89b190f5dd453911ed5baf8ca523"
@@ -1407,7 +1172,7 @@
     {
         "path": "/media/posts/23/responsive/71Ckdc1SblL._AC_SX569_-sm.jpg",
         "type": "file",
-        "md5": "112b89b190f5dd453911ed5baf8ca523"
+        "md5": "b0320dedd878c6dfe11278f769a12beb"
     },
     {
         "path": "/media/posts/23/responsive/71Ckdc1SblL._AC_SX569_-xl.jpg",
@@ -1417,17 +1182,7 @@
     {
         "path": "/media/posts/23/responsive/71Ckdc1SblL._AC_SX569_-xs.jpg",
         "type": "file",
-        "md5": "112b89b190f5dd453911ed5baf8ca523"
-    },
-    {
-        "path": "/media/posts/23/responsive/images-2026-12-03T204629.178-2xl.jpg",
-        "type": "file",
-        "md5": "f11f3681d21a65e978885205fbb1f23e"
-    },
-    {
-        "path": "/media/posts/23/responsive/images-2026-12-03T204629.178-lg.jpg",
-        "type": "file",
-        "md5": "f11f3681d21a65e978885205fbb1f23e"
+        "md5": "f2a6e5970ca237b42ca3a9a4a87ae01b"
     },
     {
         "path": "/media/posts/23/responsive/images-2026-12-03T204629.178-md.jpg",
@@ -1447,7 +1202,7 @@
     {
         "path": "/media/posts/23/responsive/images-2026-12-03T204629.178-xs.jpg",
         "type": "file",
-        "md5": "f11f3681d21a65e978885205fbb1f23e"
+        "md5": "168fbbc6bfb1f25e17b90ba84c7e2c99"
     },
     {
         "path": "media/posts/24",
@@ -1470,16 +1225,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/24/responsive/images-2026-12-03T205001.572-2xl.jpg",
-        "type": "file",
-        "md5": "ed31ba78c8155da5232450ef8e807c19"
-    },
-    {
-        "path": "/media/posts/24/responsive/images-2026-12-03T205001.572-lg.jpg",
-        "type": "file",
-        "md5": "ed31ba78c8155da5232450ef8e807c19"
-    },
-    {
         "path": "/media/posts/24/responsive/images-2026-12-03T205001.572-md.jpg",
         "type": "file",
         "md5": "ed31ba78c8155da5232450ef8e807c19"
@@ -1497,17 +1242,7 @@
     {
         "path": "/media/posts/24/responsive/images-2026-12-03T205001.572-xs.jpg",
         "type": "file",
-        "md5": "ed31ba78c8155da5232450ef8e807c19"
-    },
-    {
-        "path": "/media/posts/24/responsive/images-2026-12-03T205020.010-2xl.jpg",
-        "type": "file",
-        "md5": "e7fd2628b418e0de2a63fab18f6424a6"
-    },
-    {
-        "path": "/media/posts/24/responsive/images-2026-12-03T205020.010-lg.jpg",
-        "type": "file",
-        "md5": "e7fd2628b418e0de2a63fab18f6424a6"
+        "md5": "e7d746dc8bfc6d7d5dd92c919c8dec4d"
     },
     {
         "path": "/media/posts/24/responsive/images-2026-12-03T205020.010-md.jpg",
@@ -1527,7 +1262,7 @@
     {
         "path": "/media/posts/24/responsive/images-2026-12-03T205020.010-xs.jpg",
         "type": "file",
-        "md5": "e7fd2628b418e0de2a63fab18f6424a6"
+        "md5": "d70c62bcfd0aa9add1864ad1b1fcc27b"
     },
     {
         "path": "media/posts/25",
@@ -1550,16 +1285,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/25/responsive/images-2026-12-10T100656.603-2xl.jpg",
-        "type": "file",
-        "md5": "f1641a4dd7fc0382999336e231b75f01"
-    },
-    {
-        "path": "/media/posts/25/responsive/images-2026-12-10T100656.603-lg.jpg",
-        "type": "file",
-        "md5": "f1641a4dd7fc0382999336e231b75f01"
-    },
-    {
         "path": "/media/posts/25/responsive/images-2026-12-10T100656.603-md.jpg",
         "type": "file",
         "md5": "f1641a4dd7fc0382999336e231b75f01"
@@ -1580,16 +1305,6 @@
         "md5": "f1641a4dd7fc0382999336e231b75f01"
     },
     {
-        "path": "/media/posts/25/responsive/images-2026-12-10T100705.373-2xl.jpg",
-        "type": "file",
-        "md5": "b4f47086db27353365867262f56abcad"
-    },
-    {
-        "path": "/media/posts/25/responsive/images-2026-12-10T100705.373-lg.jpg",
-        "type": "file",
-        "md5": "b4f47086db27353365867262f56abcad"
-    },
-    {
         "path": "/media/posts/25/responsive/images-2026-12-10T100705.373-md.jpg",
         "type": "file",
         "md5": "b4f47086db27353365867262f56abcad"
@@ -1607,7 +1322,7 @@
     {
         "path": "/media/posts/25/responsive/images-2026-12-10T100705.373-xs.jpg",
         "type": "file",
-        "md5": "b4f47086db27353365867262f56abcad"
+        "md5": "0d79d63d5b11a7af8fc902db70628bd4"
     },
     {
         "path": "media/posts/26",
@@ -1630,16 +1345,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/26/responsive/images-2026-12-10T100941.322-2xl.jpg",
-        "type": "file",
-        "md5": "2b0d2f7531e97d0714054b95417932d6"
-    },
-    {
-        "path": "/media/posts/26/responsive/images-2026-12-10T100941.322-lg.jpg",
-        "type": "file",
-        "md5": "2b0d2f7531e97d0714054b95417932d6"
-    },
-    {
         "path": "/media/posts/26/responsive/images-2026-12-10T100941.322-md.jpg",
         "type": "file",
         "md5": "2b0d2f7531e97d0714054b95417932d6"
@@ -1657,17 +1362,7 @@
     {
         "path": "/media/posts/26/responsive/images-2026-12-10T100941.322-xs.jpg",
         "type": "file",
-        "md5": "2b0d2f7531e97d0714054b95417932d6"
-    },
-    {
-        "path": "/media/posts/26/responsive/images-2026-12-10T100945.840-2xl.jpg",
-        "type": "file",
-        "md5": "58e0a99afbc9b9e53aa9a323362ae037"
-    },
-    {
-        "path": "/media/posts/26/responsive/images-2026-12-10T100945.840-lg.jpg",
-        "type": "file",
-        "md5": "58e0a99afbc9b9e53aa9a323362ae037"
+        "md5": "d488df66e7fc23c582c6be17f63b2454"
     },
     {
         "path": "/media/posts/26/responsive/images-2026-12-10T100945.840-md.jpg",
@@ -1687,7 +1382,7 @@
     {
         "path": "/media/posts/26/responsive/images-2026-12-10T100945.840-xs.jpg",
         "type": "file",
-        "md5": "58e0a99afbc9b9e53aa9a323362ae037"
+        "md5": "8cc34a4fc4dd73ff72ec8005c72be6c9"
     },
     {
         "path": "media/posts/27",
@@ -1710,16 +1405,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-2xl.jpg",
-        "type": "file",
-        "md5": "e314fb742b5ca3b0f5a2f31ec7135d53"
-    },
-    {
-        "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-lg.jpg",
-        "type": "file",
-        "md5": "e314fb742b5ca3b0f5a2f31ec7135d53"
-    },
-    {
         "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-md.jpg",
         "type": "file",
         "md5": "e314fb742b5ca3b0f5a2f31ec7135d53"
@@ -1727,7 +1412,7 @@
     {
         "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-sm.jpg",
         "type": "file",
-        "md5": "e314fb742b5ca3b0f5a2f31ec7135d53"
+        "md5": "9f6cd2f61fde40263897948d8d893efd"
     },
     {
         "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-xl.jpg",
@@ -1737,17 +1422,7 @@
     {
         "path": "/media/posts/27/responsive/images-2026-12-10T101352.561-xs.jpg",
         "type": "file",
-        "md5": "e314fb742b5ca3b0f5a2f31ec7135d53"
-    },
-    {
-        "path": "/media/posts/27/responsive/images-2026-12-10T101356.841-2xl.jpg",
-        "type": "file",
-        "md5": "ca1d8f67ca6add3759a86c14c5f3f5e6"
-    },
-    {
-        "path": "/media/posts/27/responsive/images-2026-12-10T101356.841-lg.jpg",
-        "type": "file",
-        "md5": "ca1d8f67ca6add3759a86c14c5f3f5e6"
+        "md5": "29f5a83f78c64033187e9129a6d63013"
     },
     {
         "path": "/media/posts/27/responsive/images-2026-12-10T101356.841-md.jpg",
@@ -1767,7 +1442,187 @@
     {
         "path": "/media/posts/27/responsive/images-2026-12-10T101356.841-xs.jpg",
         "type": "file",
-        "md5": "ca1d8f67ca6add3759a86c14c5f3f5e6"
+        "md5": "531aab173d51630cd823dcb97e1fe18d"
+    },
+    {
+        "path": "media/posts/28",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/28/images-2026-12-16T092249.482-2.jpg",
+        "type": "file",
+        "md5": "0144ac12d77d77190d9d60b06523fffb"
+    },
+    {
+        "path": "/media/posts/28/images-2026-12-16T092249.482.jpg",
+        "type": "file",
+        "md5": "0144ac12d77d77190d9d60b06523fffb"
+    },
+    {
+        "path": "media/posts/28/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-16T092249.482-2-md.jpg",
+        "type": "file",
+        "md5": "072e51f10ccbb8b2238c4f9145c62c1a"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-16T092249.482-2-sm.jpg",
+        "type": "file",
+        "md5": "072e51f10ccbb8b2238c4f9145c62c1a"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-16T092249.482-2-xl.jpg",
+        "type": "file",
+        "md5": "072e51f10ccbb8b2238c4f9145c62c1a"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-16T092249.482-2-xs.jpg",
+        "type": "file",
+        "md5": "a030facfd6c2f3dd457011ede193a62b"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-16T092249.482-md.jpg",
+        "type": "file",
+        "md5": "072e51f10ccbb8b2238c4f9145c62c1a"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-16T092249.482-sm.jpg",
+        "type": "file",
+        "md5": "072e51f10ccbb8b2238c4f9145c62c1a"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-16T092249.482-xl.jpg",
+        "type": "file",
+        "md5": "072e51f10ccbb8b2238c4f9145c62c1a"
+    },
+    {
+        "path": "/media/posts/28/responsive/images-2026-12-16T092249.482-xs.jpg",
+        "type": "file",
+        "md5": "a030facfd6c2f3dd457011ede193a62b"
+    },
+    {
+        "path": "media/posts/29",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/29/images-2026-12-16T092514.490.jpg",
+        "type": "file",
+        "md5": "643214276900c85367077f032a1a78e4"
+    },
+    {
+        "path": "/media/posts/29/images-2026-12-16T092525.016.jpg",
+        "type": "file",
+        "md5": "1711e4a74ef781ff896585dc8c85e2df"
+    },
+    {
+        "path": "media/posts/29/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-16T092514.490-md.jpg",
+        "type": "file",
+        "md5": "20f98f8bc881458bf48d2712f64cd31e"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-16T092514.490-sm.jpg",
+        "type": "file",
+        "md5": "20f98f8bc881458bf48d2712f64cd31e"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-16T092514.490-xl.jpg",
+        "type": "file",
+        "md5": "20f98f8bc881458bf48d2712f64cd31e"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-16T092514.490-xs.jpg",
+        "type": "file",
+        "md5": "20f98f8bc881458bf48d2712f64cd31e"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-16T092525.016-md.jpg",
+        "type": "file",
+        "md5": "ae04b641a4c8f9470dcd70a7266b1a00"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-16T092525.016-sm.jpg",
+        "type": "file",
+        "md5": "ae04b641a4c8f9470dcd70a7266b1a00"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-16T092525.016-xl.jpg",
+        "type": "file",
+        "md5": "ae04b641a4c8f9470dcd70a7266b1a00"
+    },
+    {
+        "path": "/media/posts/29/responsive/images-2026-12-16T092525.016-xs.jpg",
+        "type": "file",
+        "md5": "e36408bc985a3e61b5e19b44e451c4a1"
+    },
+    {
+        "path": "media/posts/30",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/30/images-2026-12-16T092752.778.jpg",
+        "type": "file",
+        "md5": "53d52482687ada5d6de2e8518236553e"
+    },
+    {
+        "path": "/media/posts/30/images-2026-12-16T092806.318.jpg",
+        "type": "file",
+        "md5": "9377f530158820cc569b331066e901bf"
+    },
+    {
+        "path": "media/posts/30/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-16T092752.778-md.jpg",
+        "type": "file",
+        "md5": "ee6be2625195b3045a4dd44891006165"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-16T092752.778-sm.jpg",
+        "type": "file",
+        "md5": "ee6be2625195b3045a4dd44891006165"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-16T092752.778-xl.jpg",
+        "type": "file",
+        "md5": "ee6be2625195b3045a4dd44891006165"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-16T092752.778-xs.jpg",
+        "type": "file",
+        "md5": "70ac239cf80d52ed2e234d44f1a73f7e"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-16T092806.318-md.jpg",
+        "type": "file",
+        "md5": "7faa0fa223dce1ce170db9938a4761c1"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-16T092806.318-sm.jpg",
+        "type": "file",
+        "md5": "7faa0fa223dce1ce170db9938a4761c1"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-16T092806.318-xl.jpg",
+        "type": "file",
+        "md5": "7faa0fa223dce1ce170db9938a4761c1"
+    },
+    {
+        "path": "/media/posts/30/responsive/images-2026-12-16T092806.318-xs.jpg",
+        "type": "file",
+        "md5": "5efefcc7cccf0540bc4f654caf63c65e"
     },
     {
         "path": "media/posts/4",
@@ -1790,16 +1645,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/4/responsive/images-2026-11-15T202611.536-2xl.jpg",
-        "type": "file",
-        "md5": "bf8ae783360455802aa2903f98c85144"
-    },
-    {
-        "path": "/media/posts/4/responsive/images-2026-11-15T202611.536-lg.jpg",
-        "type": "file",
-        "md5": "bf8ae783360455802aa2903f98c85144"
-    },
-    {
         "path": "/media/posts/4/responsive/images-2026-11-15T202611.536-md.jpg",
         "type": "file",
         "md5": "bf8ae783360455802aa2903f98c85144"
@@ -1817,17 +1662,7 @@
     {
         "path": "/media/posts/4/responsive/images-2026-11-15T202611.536-xs.jpg",
         "type": "file",
-        "md5": "bf8ae783360455802aa2903f98c85144"
-    },
-    {
-        "path": "/media/posts/4/responsive/images-2026-11-15T202618.902-2xl.jpg",
-        "type": "file",
-        "md5": "689f28943a4e02ebff82a1007166dd97"
-    },
-    {
-        "path": "/media/posts/4/responsive/images-2026-11-15T202618.902-lg.jpg",
-        "type": "file",
-        "md5": "689f28943a4e02ebff82a1007166dd97"
+        "md5": "bf549ae7879476190b029d5b10d31608"
     },
     {
         "path": "/media/posts/4/responsive/images-2026-11-15T202618.902-md.jpg",
@@ -1847,7 +1682,7 @@
     {
         "path": "/media/posts/4/responsive/images-2026-11-15T202618.902-xs.jpg",
         "type": "file",
-        "md5": "689f28943a4e02ebff82a1007166dd97"
+        "md5": "32be4b7fe3e9374979917cd19d959e67"
     },
     {
         "path": "media/posts/5",
@@ -1870,16 +1705,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/5/responsive/images-2026-11-15T202946.497-2xl.jpg",
-        "type": "file",
-        "md5": "f77c74b66f4b16487992e1edfb087748"
-    },
-    {
-        "path": "/media/posts/5/responsive/images-2026-11-15T202946.497-lg.jpg",
-        "type": "file",
-        "md5": "f77c74b66f4b16487992e1edfb087748"
-    },
-    {
         "path": "/media/posts/5/responsive/images-2026-11-15T202946.497-md.jpg",
         "type": "file",
         "md5": "f77c74b66f4b16487992e1edfb087748"
@@ -1897,17 +1722,7 @@
     {
         "path": "/media/posts/5/responsive/images-2026-11-15T202946.497-xs.jpg",
         "type": "file",
-        "md5": "f77c74b66f4b16487992e1edfb087748"
-    },
-    {
-        "path": "/media/posts/5/responsive/images-2026-11-15T202956.376-2xl.jpg",
-        "type": "file",
-        "md5": "25da3fcbe3c950bd74b0f281a48d90fb"
-    },
-    {
-        "path": "/media/posts/5/responsive/images-2026-11-15T202956.376-lg.jpg",
-        "type": "file",
-        "md5": "25da3fcbe3c950bd74b0f281a48d90fb"
+        "md5": "6e73b28c594a29653b2f9834b3706b96"
     },
     {
         "path": "/media/posts/5/responsive/images-2026-11-15T202956.376-md.jpg",
@@ -1927,7 +1742,7 @@
     {
         "path": "/media/posts/5/responsive/images-2026-11-15T202956.376-xs.jpg",
         "type": "file",
-        "md5": "25da3fcbe3c950bd74b0f281a48d90fb"
+        "md5": "9083e68df3193b865ec1d6827f5e7adb"
     },
     {
         "path": "media/posts/6",
@@ -1950,44 +1765,24 @@
         "md5": false
     },
     {
-        "path": "/media/posts/6/responsive/917yMsogITL-2xl.jpg",
-        "type": "file",
-        "md5": "ce407c1b34da89aff4256222b7e0ce16"
-    },
-    {
-        "path": "/media/posts/6/responsive/917yMsogITL-lg.jpg",
-        "type": "file",
-        "md5": "83d36b96f651792dfbdeca5f1a3f2bbc"
-    },
-    {
         "path": "/media/posts/6/responsive/917yMsogITL-md.jpg",
-        "type": "file",
-        "md5": "1b034a7edba3533a6ae41a1141228ebd"
-    },
-    {
-        "path": "/media/posts/6/responsive/917yMsogITL-sm.jpg",
         "type": "file",
         "md5": "bf7526b8d604bb24d6c3e6854e6cae52"
     },
     {
+        "path": "/media/posts/6/responsive/917yMsogITL-sm.jpg",
+        "type": "file",
+        "md5": "c7b1ebe7207870ffb0bf64699974f1a8"
+    },
+    {
         "path": "/media/posts/6/responsive/917yMsogITL-xl.jpg",
         "type": "file",
-        "md5": "93be118bccd7e1bd7b2b36a98b3153e6"
+        "md5": "1b034a7edba3533a6ae41a1141228ebd"
     },
     {
         "path": "/media/posts/6/responsive/917yMsogITL-xs.jpg",
         "type": "file",
-        "md5": "e6087593e54e8300fa385ee7d8f88dba"
-    },
-    {
-        "path": "/media/posts/6/responsive/images-2026-11-15T203345.255-2xl.jpg",
-        "type": "file",
-        "md5": "9a1805c6ec34bb4c6ad8c4b03b8c5670"
-    },
-    {
-        "path": "/media/posts/6/responsive/images-2026-11-15T203345.255-lg.jpg",
-        "type": "file",
-        "md5": "9a1805c6ec34bb4c6ad8c4b03b8c5670"
+        "md5": "7404a069614a8bada0cad0590244c46a"
     },
     {
         "path": "/media/posts/6/responsive/images-2026-11-15T203345.255-md.jpg",
@@ -1997,7 +1792,7 @@
     {
         "path": "/media/posts/6/responsive/images-2026-11-15T203345.255-sm.jpg",
         "type": "file",
-        "md5": "9a1805c6ec34bb4c6ad8c4b03b8c5670"
+        "md5": "1a0d2b63e19d43d22a526365a13f2861"
     },
     {
         "path": "/media/posts/6/responsive/images-2026-11-15T203345.255-xl.jpg",
@@ -2007,7 +1802,7 @@
     {
         "path": "/media/posts/6/responsive/images-2026-11-15T203345.255-xs.jpg",
         "type": "file",
-        "md5": "9a1805c6ec34bb4c6ad8c4b03b8c5670"
+        "md5": "a505656c865a0e639072ea93fb9868d1"
     },
     {
         "path": "media/posts/7",
@@ -2030,16 +1825,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/7/responsive/images-2026-11-15T203710.111-2xl.jpg",
-        "type": "file",
-        "md5": "e14376947fa82f14ca01273567473d80"
-    },
-    {
-        "path": "/media/posts/7/responsive/images-2026-11-15T203710.111-lg.jpg",
-        "type": "file",
-        "md5": "e14376947fa82f14ca01273567473d80"
-    },
-    {
         "path": "/media/posts/7/responsive/images-2026-11-15T203710.111-md.jpg",
         "type": "file",
         "md5": "e14376947fa82f14ca01273567473d80"
@@ -2057,17 +1842,7 @@
     {
         "path": "/media/posts/7/responsive/images-2026-11-15T203710.111-xs.jpg",
         "type": "file",
-        "md5": "e14376947fa82f14ca01273567473d80"
-    },
-    {
-        "path": "/media/posts/7/responsive/images-2026-11-15T203727.612-2xl.jpg",
-        "type": "file",
-        "md5": "f0d9114b95d124929dbb313b662de12c"
-    },
-    {
-        "path": "/media/posts/7/responsive/images-2026-11-15T203727.612-lg.jpg",
-        "type": "file",
-        "md5": "f0d9114b95d124929dbb313b662de12c"
+        "md5": "c58fdd48c9af0fe904037bde90e4e4c3"
     },
     {
         "path": "/media/posts/7/responsive/images-2026-11-15T203727.612-md.jpg",
@@ -2110,16 +1885,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/8/responsive/images-2026-11-15T204053.915-2xl.jpg",
-        "type": "file",
-        "md5": "653ed4ca842f6b905509d32c983af713"
-    },
-    {
-        "path": "/media/posts/8/responsive/images-2026-11-15T204053.915-lg.jpg",
-        "type": "file",
-        "md5": "653ed4ca842f6b905509d32c983af713"
-    },
-    {
         "path": "/media/posts/8/responsive/images-2026-11-15T204053.915-md.jpg",
         "type": "file",
         "md5": "653ed4ca842f6b905509d32c983af713"
@@ -2137,17 +1902,7 @@
     {
         "path": "/media/posts/8/responsive/images-2026-11-15T204053.915-xs.jpg",
         "type": "file",
-        "md5": "653ed4ca842f6b905509d32c983af713"
-    },
-    {
-        "path": "/media/posts/8/responsive/images-2026-11-15T204058.246-2xl.jpg",
-        "type": "file",
-        "md5": "0b98d5b44be9befc5146255ad66d8f94"
-    },
-    {
-        "path": "/media/posts/8/responsive/images-2026-11-15T204058.246-lg.jpg",
-        "type": "file",
-        "md5": "0b98d5b44be9befc5146255ad66d8f94"
+        "md5": "cec6bfb54f9a0133e82b62737bea9d6d"
     },
     {
         "path": "/media/posts/8/responsive/images-2026-11-15T204058.246-md.jpg",
@@ -2167,7 +1922,7 @@
     {
         "path": "/media/posts/8/responsive/images-2026-11-15T204058.246-xs.jpg",
         "type": "file",
-        "md5": "0b98d5b44be9befc5146255ad66d8f94"
+        "md5": "59dda28c2dd65439b205265d7ee7b248"
     },
     {
         "path": "media/posts/9",
@@ -2190,16 +1945,6 @@
         "md5": false
     },
     {
-        "path": "/media/posts/9/responsive/images-2026-11-15T204403.235-2-2xl.jpg",
-        "type": "file",
-        "md5": "986464807509a60456eefa2458930ac0"
-    },
-    {
-        "path": "/media/posts/9/responsive/images-2026-11-15T204403.235-2-lg.jpg",
-        "type": "file",
-        "md5": "986464807509a60456eefa2458930ac0"
-    },
-    {
         "path": "/media/posts/9/responsive/images-2026-11-15T204403.235-2-md.jpg",
         "type": "file",
         "md5": "986464807509a60456eefa2458930ac0"
@@ -2217,17 +1962,7 @@
     {
         "path": "/media/posts/9/responsive/images-2026-11-15T204403.235-2-xs.jpg",
         "type": "file",
-        "md5": "986464807509a60456eefa2458930ac0"
-    },
-    {
-        "path": "/media/posts/9/responsive/images-2026-11-15T204403.235-2xl.jpg",
-        "type": "file",
-        "md5": "986464807509a60456eefa2458930ac0"
-    },
-    {
-        "path": "/media/posts/9/responsive/images-2026-11-15T204403.235-lg.jpg",
-        "type": "file",
-        "md5": "986464807509a60456eefa2458930ac0"
+        "md5": "b6c19b6f70a200e2e91fd8332e0f00b3"
     },
     {
         "path": "/media/posts/9/responsive/images-2026-11-15T204403.235-md.jpg",
@@ -2247,7 +1982,7 @@
     {
         "path": "/media/posts/9/responsive/images-2026-11-15T204403.235-xs.jpg",
         "type": "file",
-        "md5": "986464807509a60456eefa2458930ac0"
+        "md5": "b6c19b6f70a200e2e91fd8332e0f00b3"
     },
     {
         "path": "media/website",
@@ -2260,34 +1995,24 @@
         "md5": false
     },
     {
-        "path": "/media/website/responsive/rugs-textures-hub-logo-2xl.png",
-        "type": "file",
-        "md5": "e1d451e33600b0c965f1c76a03ad68c0"
-    },
-    {
-        "path": "/media/website/responsive/rugs-textures-hub-logo-lg.png",
-        "type": "file",
-        "md5": "771010facda41564a2ff2e5c00b7d606"
-    },
-    {
         "path": "/media/website/responsive/rugs-textures-hub-logo-md.png",
-        "type": "file",
-        "md5": "f3822db8a6a4d8f3861ca593d2187f85"
-    },
-    {
-        "path": "/media/website/responsive/rugs-textures-hub-logo-sm.png",
         "type": "file",
         "md5": "fb65920e30b7a1e1a7fcabb558eb45dc"
     },
     {
+        "path": "/media/website/responsive/rugs-textures-hub-logo-sm.png",
+        "type": "file",
+        "md5": "37b46ca7b7dc1082ffd320c92acb66cc"
+    },
+    {
         "path": "/media/website/responsive/rugs-textures-hub-logo-xl.png",
         "type": "file",
-        "md5": "4857d5c915931b470ef168d1f386a133"
+        "md5": "f3822db8a6a4d8f3861ca593d2187f85"
     },
     {
         "path": "/media/website/responsive/rugs-textures-hub-logo-xs.png",
         "type": "file",
-        "md5": "1aab8a322d6c9d25955a4d05ba9d344b"
+        "md5": "40107dc4d4f02b897750cfec6959c57f"
     },
     {
         "path": "/media/website/rugs-textures-hub-logo.png",
@@ -2302,7 +2027,7 @@
     {
         "path": "/modern-rug-designs-that-add-style-comfort-and-visual-interest-to-your-home/index.html",
         "type": "file",
-        "md5": "cb6ff29b1cab56974664f2ab033e412c"
+        "md5": "29e9ec87cbdd18a53a52219a3fafb79a"
     },
     {
         "path": "natural-elegance-and-practical-style-for-every-interior",
@@ -2312,7 +2037,7 @@
     {
         "path": "/natural-elegance-and-practical-style-for-every-interior/index.html",
         "type": "file",
-        "md5": "91722c73bde589960b84593eb9198934"
+        "md5": "57b21d3268063dddb93acd15c81bbadd"
     },
     {
         "path": "natural-fiber-rugs-a-timeless-addition-to-beautiful-interior-spaces",
@@ -2322,7 +2047,7 @@
     {
         "path": "/natural-fiber-rugs-a-timeless-addition-to-beautiful-interior-spaces/index.html",
         "type": "file",
-        "md5": "cd2b2c6b1b58d9cad10eb62426f78864"
+        "md5": "c911626e939c9800290c5927ccea5138"
     },
     {
         "path": "page",
@@ -2337,7 +2062,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "61071aeae456695ddc1656ff5b1bfd8d"
+        "md5": "f009b9e4f69338cdc65bc7379a0b85d1"
     },
     {
         "path": "page/3",
@@ -2347,7 +2072,7 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "67c439e197a206116494070f60b9bbf9"
+        "md5": "be3de861ed2f3e29d21dcf090aa03f7d"
     },
     {
         "path": "page/4",
@@ -2357,17 +2082,7 @@
     {
         "path": "/page/4/index.html",
         "type": "file",
-        "md5": "419fd30c30a019f6aa69279905054785"
-    },
-    {
-        "path": "page/5",
-        "type": "directory",
-        "md5": false
-    },
-    {
-        "path": "/page/5/index.html",
-        "type": "file",
-        "md5": "67f64c0392872858be2b854dbec91894"
+        "md5": "615e25d81db8d3340613b9bee60f9ba2"
     },
     {
         "path": "privacy-policy",
@@ -2377,7 +2092,7 @@
     {
         "path": "/privacy-policy/index.html",
         "type": "file",
-        "md5": "4d34571298303666c61c85e509d8be87"
+        "md5": "8dacfb7e53d8effb91f7a1bac5436275"
     },
     {
         "path": "robots.txt",
@@ -2387,12 +2102,22 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "bb2ac10e7c0468c1767d622e2290271e"
+        "md5": "4a3b5b1935b9ed873c47fd8f44ff54f8"
     },
     {
         "path": "sitemap.xsl",
         "type": "file",
         "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "stylish-and-versatile-seating-for-modern-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/stylish-and-versatile-seating-for-modern-homes/index.html",
+        "type": "file",
+        "md5": "ce9f99ef6554f56719924987e9669fd9"
     },
     {
         "path": "tags",
@@ -2407,7 +2132,7 @@
     {
         "path": "/tags/blackout-velvet-drapes/index.html",
         "type": "file",
-        "md5": "a4a684c34c213ad0de837d19304256ca"
+        "md5": "a89a8ff2c91e941833018aa14abb8da6"
     },
     {
         "path": "tags/boho-floor-cushions",
@@ -2417,22 +2142,7 @@
     {
         "path": "/tags/boho-floor-cushions/index.html",
         "type": "file",
-        "md5": "18f916e6319d883fc9de9129546ee407"
-    },
-    {
-        "path": "tags/boho-floor-cushions/page",
-        "type": "directory",
-        "md5": false
-    },
-    {
-        "path": "tags/boho-floor-cushions/page/2",
-        "type": "directory",
-        "md5": false
-    },
-    {
-        "path": "/tags/boho-floor-cushions/page/2/index.html",
-        "type": "file",
-        "md5": "8a441d10a6044ec67f2edb1f2d0729bc"
+        "md5": "42b7d35996963c2b1a93518966b08903"
     },
     {
         "path": "tags/cable-knit-throw-blankets",
@@ -2442,7 +2152,7 @@
     {
         "path": "/tags/cable-knit-throw-blankets/index.html",
         "type": "file",
-        "md5": "0956af3cdce6069a9864443a778702a1"
+        "md5": "a66b653f89878bce7f7664f40ea9b500"
     },
     {
         "path": "tags/chunky-knit-blankets",
@@ -2452,7 +2162,7 @@
     {
         "path": "/tags/chunky-knit-blankets/index.html",
         "type": "file",
-        "md5": "1cde0dd031e8dc3740974b5ecd6c11c2"
+        "md5": "ffd8a509492780899598b96de5d9da92"
     },
     {
         "path": "tags/double-curtain-rods",
@@ -2462,7 +2172,7 @@
     {
         "path": "/tags/double-curtain-rods/index.html",
         "type": "file",
-        "md5": "278f2c747bc051f3c816c6b1ff265bad"
+        "md5": "1db64d08062b9c50c1f9a6c1ef96f27b"
     },
     {
         "path": "tags/embroidered-accent-pillows",
@@ -2472,7 +2182,7 @@
     {
         "path": "/tags/embroidered-accent-pillows/index.html",
         "type": "file",
-        "md5": "c9d8ab19f35288c2cfbb40438d9366aa"
+        "md5": "c10be7cb9ade9c69ea3fb8020921c63e"
     },
     {
         "path": "tags/geometric-wool-rugs",
@@ -2482,12 +2192,12 @@
     {
         "path": "/tags/geometric-wool-rugs/index.html",
         "type": "file",
-        "md5": "0dcca37e7bb9b0a4aa66bde20444adfc"
+        "md5": "4c4c45e4603f961792275d65baf0449a"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "ea43634ed84acc5d88ce0f8826275983"
+        "md5": "5ce318830aff2b2748b3b8aa62f8a484"
     },
     {
         "path": "tags/jute-base-rugs",
@@ -2497,7 +2207,7 @@
     {
         "path": "/tags/jute-base-rugs/index.html",
         "type": "file",
-        "md5": "22637f881e7a1346a15b0c9393197b90"
+        "md5": "74b3007ba380f5f35aa7aa3d0eaed5aa"
     },
     {
         "path": "tags/knitted-throws-and-pillows",
@@ -2507,7 +2217,7 @@
     {
         "path": "/tags/knitted-throws-and-pillows/index.html",
         "type": "file",
-        "md5": "c3a837dfb6d22173c3665749686e5711"
+        "md5": "c9fe71cb9e118de31825985dd50011b9"
     },
     {
         "path": "tags/large-floor-poufs",
@@ -2517,7 +2227,7 @@
     {
         "path": "/tags/large-floor-poufs/index.html",
         "type": "file",
-        "md5": "f41059e173f7805de47424f47073ae58"
+        "md5": "ef311cb464e4775a82b9919bd019b039"
     },
     {
         "path": "tags/layered-area-rugs",
@@ -2527,22 +2237,7 @@
     {
         "path": "/tags/layered-area-rugs/index.html",
         "type": "file",
-        "md5": "f5599fd50f333448076da3c8685043d1"
-    },
-    {
-        "path": "tags/layered-area-rugs/page",
-        "type": "directory",
-        "md5": false
-    },
-    {
-        "path": "tags/layered-area-rugs/page/2",
-        "type": "directory",
-        "md5": false
-    },
-    {
-        "path": "/tags/layered-area-rugs/page/2/index.html",
-        "type": "file",
-        "md5": "7e663089627daecb2f21b209be51d039"
+        "md5": "32034ba12645561b3a06266b0c7a146a"
     },
     {
         "path": "tags/sheer-linen-curtains",
@@ -2552,7 +2247,7 @@
     {
         "path": "/tags/sheer-linen-curtains/index.html",
         "type": "file",
-        "md5": "49fecb749b75025224b8b4efbadf5082"
+        "md5": "62291242fe4432525547e1c5f35b0cf9"
     },
     {
         "path": "tags/tufted-floor-pillows",
@@ -2562,7 +2257,7 @@
     {
         "path": "/tags/tufted-floor-pillows/index.html",
         "type": "file",
-        "md5": "999282382bba361424b1849095692023"
+        "md5": "e8ebabcd3305feb4be2fa0a114474a7b"
     },
     {
         "path": "tags/velvet-and-linen-curtains",
@@ -2572,7 +2267,7 @@
     {
         "path": "/tags/velvet-and-linen-curtains/index.html",
         "type": "file",
-        "md5": "df85ab5df23fa8b8ace7cb2fb28a8f4a"
+        "md5": "5251d63546bf9f179c8105d3730d26d2"
     },
     {
         "path": "tags/velvet-floor-cushions",
@@ -2582,7 +2277,7 @@
     {
         "path": "/tags/velvet-floor-cushions/index.html",
         "type": "file",
-        "md5": "d096ae740318a9843d2cebeaf887ae9b"
+        "md5": "d86013862c80a8317d5bbab4da6d8fe2"
     },
     {
         "path": "tags/vintage-overdyed-rugs",
@@ -2592,7 +2287,7 @@
     {
         "path": "/tags/vintage-overdyed-rugs/index.html",
         "type": "file",
-        "md5": "7f94251d333440c412703f23445ee390"
+        "md5": "d46269808f823dfca92fe34ae3b7062b"
     },
     {
         "path": "timeless-rug-designs-that-bring-character-and-personality-to-your-home",
@@ -2602,7 +2297,7 @@
     {
         "path": "/timeless-rug-designs-that-bring-character-and-personality-to-your-home/index.html",
         "type": "file",
-        "md5": "4946f01f0c855916cf8a785672109014"
+        "md5": "13ca7591b2f41566ad791a259e953c3a"
     },
     {
         "path": "transforming-your-living-space-with-comfortable-and-stylish-furniture",
@@ -2612,6 +2307,6 @@
     {
         "path": "/transforming-your-living-space-with-comfortable-and-stylish-furniture/index.html",
         "type": "file",
-        "md5": "5d9bbab098b6d75af964e730eca76fad"
+        "md5": "55645a14c0530a67c43d43bce93e9938"
     }
 ]
